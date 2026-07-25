@@ -39,7 +39,6 @@ Flash      Pro
 prompt_router/
 │
 ├── app.py
-├── requirements.txt
 └── .env
 ```
 

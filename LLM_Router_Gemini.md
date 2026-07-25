@@ -23,7 +23,7 @@ Large Language Models have different strengths.
 User Prompt
       │
       ▼
-Gemini Flash Router
+Gemini Flash/Open Model Router
       │
       ▼
 Is it SIMPLE or COMPLEX?
@@ -204,8 +204,8 @@ if __name__ == "__main__":
 
 You built an AI prompt router that:
 
-- Classifies prompts using Gemini 2.5 Flash
+- Classifies prompts using Gemini 3.5 Flash or Open Models
 - Uses Pydantic structured outputs
 - Routes simple requests to Flash
-- Routes complex requests to Gemini 2.5 Pro
+- Routes complex requests to Gemini 3.1 Pro
 - Includes logging and fallback error handling
